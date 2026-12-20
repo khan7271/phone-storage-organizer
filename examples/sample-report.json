@@ -1,0 +1,100 @@
+{
+  "root": "/home/user/phone-export",
+  "file_count": 12,
+  "total_bytes": 28250500,
+  "duplicate_groups": [
+    {
+      "sha256": "c107405f931a3dec84f297fd626ade3df204cdb11f5b6da6ca1490db3ca0149c",
+      "size_each": 8000000,
+      "keep": "Download/big-video-backup.mp4",
+      "copies": [
+        "Download/big-video.mp4"
+      ],
+      "reclaimable": 8000000
+    },
+    {
+      "sha256": "59fe139d1e80af8db1c54b01cd09816fc0e5b60ff41ac4f8dd5f28f9eb20d47e",
+      "size_each": 2000000,
+      "keep": "DCIM/IMG_20261220_120001.jpg",
+      "copies": [
+        "Download/photo-copy.jpg",
+        "Download/photo-copy2.jpg"
+      ],
+      "reclaimable": 4000000
+    }
+  ],
+  "temp_files": [
+    {
+      "rel": "Download/setup.part",
+      "size": 500000
+    },
+    {
+      "rel": ".thumbnails/thumb1.cache",
+      "size": 300000
+    },
+    {
+      "rel": "Download/app.log",
+      "size": 50000
+    }
+  ],
+  "burst_groups": [
+    [
+      "DCIM/IMG_20261220_120001.jpg",
+      "DCIM/IMG_20261220_120002.jpg",
+      "DCIM/IMG_20261220_120003.jpg",
+      "DCIM/IMG_20261220_120004.jpg"
+    ]
+  ],
+  "largest": [
+    {
+      "rel": "Download/big-video.mp4",
+      "size": 8000000
+    },
+    {
+      "rel": "Download/big-video-backup.mp4",
+      "size": 8000000
+    },
+    {
+      "rel": "DCIM/IMG_20261220_120001.jpg",
+      "size": 2000000
+    },
+    {
+      "rel": "Download/photo-copy.jpg",
+      "size": 2000000
+    },
+    {
+      "rel": "Download/photo-copy2.jpg",
+      "size": 2000000
+    },
+    {
+      "rel": "DCIM/IMG_20261220_120003.jpg",
+      "size": 1900000
+    },
+    {
+      "rel": "DCIM/IMG_20261220_120002.jpg",
+      "size": 1800000
+    },
+    {
+      "rel": "DCIM/IMG_20261220_120004.jpg",
+      "size": 1700000
+    },
+    {
+      "rel": "Download/setup.part",
+      "size": 500000
+    },
+    {
+      "rel": ".thumbnails/thumb1.cache",
+      "size": 300000
+    },
+    {
+      "rel": "Download/app.log",
+      "size": 50000
+    },
+    {
+      "rel": "Download/notes.txt",
+      "size": 500
+    }
+  ],
+  "potential_reclaim_bytes": 12850000,
+  "quarantine_moves": []
+}
